@@ -1,8 +1,10 @@
 
 <div align="center">
   <img src="banner.jpg" width="65%" alt="is ur network weak?" />
-
   <br/>
+  <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tah00r&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="tah00r" />
+</p>
   <samp>let it happen.</samp>
   <br/>
   <a href="https://portfolio.tahoor.dev">website</a>
